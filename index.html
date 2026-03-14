@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent News and Events</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            padding: 70px 100px;
+        }
+
+        /* MAIN LAYOUT */
+
+        .news-section {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        /* LEFT TEXT AREA */
+
+        .news-left {
+            width: 300px;
+        }
+
+        .news-left h1 {
+            font-size: 36px;
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            color: #222;
+        }
+
+        .view-more {
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-decoration: none;
+            color: #444;
+            border-bottom: 1px solid #444;
+            padding-bottom: 3px;
+        }
+
+        .view-more:hover {
+            opacity: 0.7;
+        }
+
+        /* RIGHT NEWS CARDS */
+
+        .news-cards {
+            display: flex;
+            gap: 35px;
+        }
+
+        /* CARD */
+
+        .card {
+            width: 340px;
+            cursor: pointer;
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            margin-bottom: 18px;
+        }
+
+        /* CATEGORY */
+
+        .category {
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #777;
+            margin-bottom: 8px;
+        }
+
+        /* TITLE */
+
+        .card h3 {
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 1.4;
+            color: #222;
+        }
+
+        /* HOVER EFFECT */
+
+        .card:hover img {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="news-section">
+
+        <div class="news-left">
+
+            <h1>Recent news<br>and events</h1>
+
+            <a href="#" class="view-more">VIEW MORE →</a>
+
+        </div>
+
+
+        <div class="news-cards">
+
+            <div class="card">
+
+                <img src="event1.jpeg">
+
+                <div class="category">INTERVIEW</div>
+
+                <h3>Always applying higher standards</h3>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="event2.jpeg">
+
+                <div class="category">INTERVIEW</div>
+
+                <h3>Ecological materials and performances</h3>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="event3.jpeg">
+
+                <div class="category">INTERVIEW</div>
+
+                <h3>Cultural artifacts and new attitudes</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
